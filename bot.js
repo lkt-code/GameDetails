@@ -3,6 +3,7 @@ const { getIdGame, getGameDetails } = require('./GameDetails.js');
 const https = require('https');
 const express = require('express');
 const bot = new Telegraf(process.env.token);
+const app = express();
 app.use(express.json());
 app.use(bot.webhookCallback('/bot'));
 
