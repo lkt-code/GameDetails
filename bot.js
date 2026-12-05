@@ -127,7 +127,7 @@ bot.on('text', async (ctx) => {
     }
   } catch (error) {
     console.error(error);
-    await ctx.reply(`⚠️ Error fetching game details: ${error.message}`);
+    await ctx.reply(`⚠️ Sorry, we couldn't find the game you're looking for. Please check the game name and try again.`);
   } finally {
     // Delete the waiting message in all cases (success, not found, or error)
     ctx.telegram
